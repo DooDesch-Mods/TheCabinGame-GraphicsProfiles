@@ -25,3 +25,5 @@ Use **Restore previous** to undo a profile or **Restore previous custom settings
 [![DooDesch Mods on Discord](https://mods.doodesch.de/img/card.png)](https://mods.doodesch.de)
 
 Join the DooDesch Mods Discord: update pings, polls on what comes next, and playtests of new mods.
+
+To everyone who has endorsed Graphics Profiles: thank you. It really brightens my day.
